@@ -1,0 +1,9 @@
+# Laporan & dokumen pribadi (berisi identitas)
+*.docx
+~$*
+
+# Editor & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
